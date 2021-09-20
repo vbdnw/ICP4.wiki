@@ -8,7 +8,7 @@ Welcome to the ICP4 wiki!
   it should change the empty frame's back ground with relevant images and text. For 
   example, when the mouse hovered on Image I's first image, it should change the empty 
   frame's contents (both background-image and text), as shown in Image II.
-# TASK 2: FIND ME
+# TASK 2: GITHUB FIND ME
 * Create an app that makes the call to the GitHub API (https://api.github.com/) and 
   displays the following user's account details when any user searched by user name
 * Name of the user
